@@ -1,0 +1,8 @@
+# 文档许可：CC BY 4.0
+
+本仓库中的 Markdown 文档（`README.md`、`docs/*.md`）采用
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可。
+
+你可以自由地共享与改编，只需保留署名与来源链接。
+
+代码文件（`tools/*.c`、`scripts/*.sh`）采用 MIT 许可，见 `LICENSE-code`。
